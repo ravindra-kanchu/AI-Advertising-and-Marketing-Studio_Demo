@@ -1,0 +1,6 @@
+{
+  "name": "AI Advertising and Marketing Studio",
+  "description": "An educational AI learning studio for school students to learn how AI creates digital advertising campaigns, including posters, slogans, voiceovers, and short promotional videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
